@@ -1,20 +1,24 @@
 <!DOCTYPE html>
 <!-- E3.html
      Author:  your name
-     Purpose: six headings, each followed by a styled paragraph -->
+     Purpose: a page that uses an external style sheet -->
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Exercise 3: Headings and paragraphs</title>
+  <title>Exercise 3: Timetable</title>
   <style>
-    /* Paste your .para1, .para2 and .para3 rules from Exercise 2 here */
-
+    body { font-family: Arial, Helvetica, sans-serif; margin: 16px; color: #1f2937; }
+    h1 { color: #0e7490; }
+    li { padding: 6px 0; }
   </style>
 </head>
 <body>
-  <!-- Heading and paragraph 1 -->
-  <h1>Heading 1</h1>
-  <p class="para1">The first paragraph uses para1.</p>
-
+  <!-- Weekly timetable -->
+  <h1 style="text-transform: uppercase;">Web Development</h1>
+  <ul>
+    <li>Monday: lecture, 10am</li>
+    <li style="background-color: #fef3c7; font-weight: bold;">Wednesday: lab, 2pm</li>
+    <li>Friday: lab, 11am</li>
+  </ul>
 </body>
 </html>

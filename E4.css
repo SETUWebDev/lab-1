@@ -1,3 +1,8 @@
 /* E4.css
    Author:  your name
-   Purpose: paragraph classes for E4.html */
+   Purpose: the cascade and inheritance */
+body { font-family: Verdana, sans-serif; color: #1f2937; }
+h2 { color: #15803d; }
+p { font-family: Georgia, serif; }
+li { font-family: "Courier New", monospace; }
+h2 { color: #b91c1c; }
